@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "agent-social-studio",
+  "displayName": "Agent Social Studio",
+  "version": "1.0.0",
+  "description": "Plan, lint, stage, and analyze multi-channel social calendars and short-form video campaigns with human-in-the-loop SHA-256 approval locks.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Show my Agent Social Studio workspace overview, social health score, and upcoming schedule",
+    "Analyze our top outlier posts and funnel balance, then plan a 4-channel repurposing waterfall",
+    "Lint and stage a new multi-channel campaign in pending_review for my approval"
+  ],
+  "author": {
+    "name": "Agent Social Studio",
+    "url": "https://agentsocialstudio.com"
+  },
+  "homepage": "https://agentsocialstudio.com/docs/mcp",
+  "repository": "https://github.com/loginov-kirill/agent-social-studio-plugin",
+  "license": "MIT",
+  "keywords": [
+    "social-media",
+    "content-calendar",
+    "marketing",
+    "analytics",
+    "creator-tools",
+    "video"
+  ]
+}

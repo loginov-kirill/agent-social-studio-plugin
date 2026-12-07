@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "studio": {
+      "url": "https://api.agentsocialstudio.com/mcp"
+    }
+  }
+}
