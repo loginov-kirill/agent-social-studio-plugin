@@ -56,5 +56,5 @@ agy plugin install https://github.com/loginov-kirill/agent-social-studio-plugin
 
 - **Full MCP & Plugin Documentation**: [https://agentsocialstudio.com/docs/mcp](https://agentsocialstudio.com/docs/mcp)
 - **Web Studio**: [https://agentsocialstudio.com](https://agentsocialstudio.com)
-- **Support & Issue Tracker**: [GitHub Issues](https://github.com/loginov-kirill/agent-social-studio-plugin/issues) · `hello@loginov.ai`
+- **Support & Issue Tracker**: [GitHub Issues](https://github.com/loginov-kirill/agent-social-studio-plugin/issues) · `k.loginov.dev@gmail.com`
 - **License**: [MIT](./LICENSE)
