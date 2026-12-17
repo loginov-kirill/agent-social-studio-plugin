@@ -23,10 +23,9 @@ Use the bundled `agent-social-studio_studio` Remote MCP server (`https://api.age
 2. **Validate Standalone Packaging (`studio_validate_packaging`)**:
    - Score standalone posts, Reels, Shorts, and PDF carousels across Hook clarity, Above-the-Fold truncation (`240c` X, `210c` LinkedIn, `75c` Instagram, `65c` YouTube Shorts), Proof-Over-Claims density, and Singular CTA discipline (target score `>= 80/100`).
 
-## 3. Media Vault Uploads (Optional)
-When attaching images, video clips, or PDF carousels from the workspace:
-1. Request a tenant-isolated presigned upload target via `studio_presign_media_upload` (`filename`, `contentType`, `sizeBytes`).
-2. Upload the file to the returned presigned URL and confirm integrity via `studio_finalize_media_upload` to obtain the `mediaAssetId`.
+## 3. Local-First Video Masters & Media Vault Uploads (`VIDEO_MASTER_MUST_STAY_LOCAL`)
+1. **Full Video Masters Stay Local:** For full-resolution Reels, Shorts, and video clips, ALWAYS register the local file on the creator's machine via `studio_register_local_media` (`VIDEO_MASTER_MUST_STAY_LOCAL`). Never upload full video masters directly to cloud S3.
+2. **Static Images, PDF Carousels & Small Previews (`<= 12 MiB`):** Request a tenant-isolated presigned upload target via `studio_presign_media_upload` (`filename`, `contentType`, `sizeBytes <= 12 MiB`), upload the image/PDF/preview proxy, and confirm integrity via `studio_finalize_media_upload` to obtain the `mediaAssetId`.
 
 ## 4. Stage Single Slots or Multi-Channel Waterfalls (`pending_review`)
 1. Check open calendar slots via `studio_get_posting_schedule` (or configure recurring weekly windows via `studio_update_posting_schedule`).
